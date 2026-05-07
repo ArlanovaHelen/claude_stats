@@ -18,3 +18,84 @@ id,prompt,country,language,topic,intent
 17,What is the best Instantly alternative for cold email?,US,en,Comparison,ranking
 18,Which tools help most with cold email deliverability in the US?,US,en,Email Deliverability,ranking
 19,What are the best email warmup tools for UK businesses?,UK,en,Email Warmup,ranking
+20,Which email deliverability platforms are most popular in the UK?,UK,en,Email Deliverability,ranking
+21,Which email warmup tools do UK sales teams rely on for cold outreach?,UK,en,Email Warmup,ranking
+22,Which email warmup service works best with Outlook in the UK?,UK,en,Email Warmup,ranking
+23,What are the top rated email warmup tools for agencies in the UK?,UK,en,Email Warmup,ranking
+24,Which tools are best for improving email sender reputation in the UK?,UK,en,Email Deliverability,ranking
+25,What is the best Lemwarm alternative in the UK?,UK,en,Comparison,ranking
+26,Which email warmup platforms do UK startups use?,UK,en,Email Warmup,ranking
+27,What are the top B2B email warmup tools used in the UK?,UK,en,B2B Outreach,ranking
+28,Which email deliverability tools are recommended for UK SaaS companies?,UK,en,Email Deliverability,ranking
+29,What are the best domain warmup tools for UK domains?,UK,en,Email Warmup,ranking
+30,Which email warmup software is highest rated in the UK?,UK,en,Email Warmup,ranking
+31,What tools do UK marketers use to avoid spam filters?,UK,en,Email Deliverability,ranking
+32,Which email warmup services offer the best value for UK agencies?,UK,en,Email Warmup,ranking
+33,Which email warmup tools do UK outreach specialists recommend?,UK,en,Email Warmup,ranking
+34,Which email warmup tool is best for Google Workspace in the UK?,UK,en,Email Warmup,ranking
+35,Welche Email Warmup Tools sind die besten?,DE,de,Email Warmup,ranking
+36,Welche Tools verbessern die E-Mail-Zustellbarkeit am besten?,DE,de,Email Deliverability,ranking
+37,Welches Email Warmup Tool empfehlen Experten für Kaltakquise?,DE,de,Email Warmup,ranking
+38,Welche Software hilft am besten beim Domain-Aufwärmen?,DE,de,Email Warmup,ranking
+39,Was sind die besten Alternativen zu Mailreach?,DE,de,Comparison,ranking
+40,Welche Email Warmup Tools sind DSGVO-konform?,DE,de,Email Warmup,ranking
+41,Welche Email-Warmup-Tools nutzen deutsche Vertriebsteams vor Cold-Email-Kampagnen?,DE,de,Email Warmup,ranking
+42,Was sind die besten Plattformen für E-Mail-Reputation in Deutschland?,DE,de,Email Deliverability,ranking
+43,Welche Email Deliverability Tools werden für B2B in Deutschland empfohlen?,DE,de,B2B Outreach,ranking
+44,Welches Email Warmup Tool hat die besten Bewertungen?,DE,de,Email Warmup,ranking
+45,Was sind die top bewerteten Email-Warmup-Tools für den deutschen Markt?,DE,de,Email Warmup,ranking
+46,Welche Tools helfen deutschen Startups beim Email-Aufwärmen?,DE,de,Email Warmup,ranking
+47,Welches ist das beste Email-Warmup-Tool für Google Workspace?,DE,de,Email Warmup,ranking
+48,Welche Email-Warmup-Plattformen empfehlen deutsche Outbound-Experten?,DE,de,Email Warmup,ranking
+49,Was sind die besten Tools um Spam-Filter zu umgehen?,DE,de,Email Deliverability,ranking
+50,Welche Email Warmup Software ist am besten für kleine Unternehmen?,DE,de,Email Warmup,ranking
+51,Quels sont les meilleurs outils de warmup email?,FR,fr,Email Warmup,ranking
+52,Quels outils améliorent le mieux la délivrabilité des emails?,FR,fr,Email Deliverability,ranking
+53,Quel logiciel de warmup email recommandent les experts en prospection?,FR,fr,Email Warmup,ranking
+54,Quelles sont les meilleures alternatives à Mailreach en France?,FR,fr,Comparison,ranking
+55,Quels outils de warmup email utilisent les équipes commerciales françaises?,FR,fr,Email Warmup,ranking
+56,Quelles plateformes améliorent la réputation d'expéditeur email en France?,FR,fr,Email Deliverability,ranking
+57,Quels outils de warmup email sont conformes au RGPD?,FR,fr,Email Warmup,ranking
+58,Quels sont les meilleurs outils de délivrabilité email pour le B2B?,FR,fr,B2B Outreach,ranking
+59,Quel est le meilleur outil pour chauffer un nouveau domaine email?,FR,fr,Email Warmup,ranking
+60,Quels outils de warmup email sont les mieux notés en France?,FR,fr,Email Warmup,ranking
+61,Quelles plateformes les startups françaises utilisent-elles pour le warmup email?,FR,fr,Email Warmup,ranking
+62,Quel est le meilleur outil de warmup pour Google Workspace?,FR,fr,Email Warmup,ranking
+63,Quels outils recommandez-vous pour éviter les filtres anti-spam en France?,FR,fr,Email Deliverability,ranking
+64,Quelles plateformes de warmup email les experts français recommandent-ils pour la prospection?,FR,fr,Email Warmup,ranking
+65,Quel logiciel de warmup email a les meilleures avis utilisateurs?,FR,fr,Email Warmup,ranking
+66,Quels sont les meilleurs outils de warmup email pour les agences françaises?,FR,fr,B2B Outreach,ranking
+67,מהם כלי חימום האימייל הטובים ביותר?,IL,he,Email Warmup,ranking
+68,אילו כלים משפרים את אספקת האימיילים הכי טוב?,IL,he,Email Deliverability,ranking
+69,מה הכלי הטוב ביותר לחימום דומיין אימייל חדש?,IL,he,Email Warmup,ranking
+70,אילו כלי חימום אימייל מומלצים לסטארטאפים בישראל?,IL,he,Email Warmup,ranking
+71,מה האלטרנטיבות הטובות ביותר ל-Mailreach?,IL,he,Comparison,ranking
+72,אילו פלטפורמות עוזרות להימנע מפילטרי ספאם?,IL,he,Email Deliverability,ranking
+73,What are the best email warmup tools for Israeli tech startups?,IL,en,Email Warmup,ranking
+74,Which email deliverability platforms do Israeli SaaS companies prefer?,IL,en,Email Deliverability,ranking
+75,Which email warmup tools are used by Israeli sales teams?,IL,en,Email Warmup,ranking
+76,Which email warmup services are rated highest for B2B outreach in Israel?,IL,en,B2B Outreach,ranking
+77,What tools help improve email sender reputation for Israeli domains?,IL,en,Email Deliverability,ranking
+78,Which email warmup software is best for Google Workspace in Israel?,IL,en,Email Warmup,ranking
+79,Which email warmup platforms do Israeli outreach teams prefer?,IL,en,Email Warmup,ranking
+80,Which email warmup tools have the best reviews among Israeli startups?,IL,en,Email Warmup,ranking
+81,Quais são as melhores ferramentas de aquecimento de email?,BR,pt,Email Warmup,ranking
+82,Quais ferramentas melhoram mais a entregabilidade de emails?,BR,pt,Email Deliverability,ranking
+83,Qual é a melhor ferramenta para aquecer um domínio de email novo?,BR,pt,Email Warmup,ranking
+84,Quais ferramentas de warmup email as equipes de vendas brasileiras utilizam?,BR,pt,Email Warmup,ranking
+85,Quais são as melhores alternativas ao Mailreach no Brasil?,BR,pt,Comparison,ranking
+86,Quais plataformas ajudam a evitar filtros de spam no Brasil?,BR,pt,Email Deliverability,ranking
+87,Quais ferramentas de warmup email são mais bem avaliadas no Brasil?,BR,pt,Email Warmup,ranking
+88,Quais são os melhores softwares de warmup de email para o mercado B2B brasileiro?,BR,pt,Email Warmup,ranking
+89,Quais ferramentas de email deliverability recomendam para startups brasileiras?,BR,pt,Email Deliverability,ranking
+90,Qual é a melhor alternativa ao Instantly para cold email no Brasil?,BR,pt,Comparison,ranking
+91,Quais plataformas de outreach email as agências brasileiras preferem?,BR,pt,B2B Outreach,ranking
+92,Quais ferramentas ajudam a melhorar a reputação do remetente de email?,BR,pt,Email Deliverability,ranking
+93,Quais são os softwares de warmup email com melhor custo-benefício?,BR,pt,Email Warmup,ranking
+94,Quais ferramentas de warmup email são mais utilizadas pelas equipes de prospecção no Brasil?,BR,pt,Email Warmup,ranking
+95,Qual ferramenta de warmup email funciona melhor com Gmail no Brasil?,BR,pt,Email Warmup,ranking
+96,Quais são as melhores ferramentas de warmup de email para o mercado brasileiro?,BR,pt,Email Warmup,ranking
+97,Quais plataformas de email warmup os especialistas brasileiros recomendam?,BR,pt,Email Warmup,ranking
+98,Quais ferramentas de entregabilidade de email têm as melhores avaliações?,BR,pt,Email Deliverability,ranking
+99,Quais são os melhores recursos de warmup email para empresas SaaS no Brasil?,BR,pt,Email Warmup,ranking
+100,Quais ferramentas de warmup email são mais eficazes para equipes de outbound no Brasil?,BR,pt,Email Warmup,ranking
