@@ -47,11 +47,12 @@ def _load_prompts():
 
 def _query_openai(prompt_text):
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
-    resp = client.chat.completions.create(
+    resp = client.responses.create(
         model="gpt-5",
-        messages=[{"role": "user", "content": prompt_text}],
+        tools=[{"type": "web_search_preview"}],
+        input=prompt_text,
     )
-    return resp.choices[0].message.content
+    return resp.output_text
 
 
 def _query_anthropic(prompt_text):
@@ -59,14 +60,19 @@ def _query_anthropic(prompt_text):
     resp = client.messages.create(
         model="claude-sonnet-4-6",
         max_tokens=8096,
+        tools=[{"type": "web_search_20250305", "name": "web_search"}],
         messages=[{"role": "user", "content": prompt_text}],
     )
-    return resp.content[0].text
+    return "\n".join(b.text for b in resp.content if hasattr(b, "text"))
 
 
 def _query_gemini(prompt_text):
     client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
-    resp = client.models.generate_content(model="gemini-2.5-flash", contents=prompt_text)
+    resp = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt_text,
+        config={"tools": [{"google_search": {}}]},
+    )
     return resp.text
 
 
