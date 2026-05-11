@@ -1,8 +1,6 @@
 name: GEO Daily
 
 on:
-  schedule:
-    - cron: "0 5 * * *"   # 06:00 UTC = 09:00 Israel time
   workflow_dispatch:       # allow manual trigger
 
 env:
